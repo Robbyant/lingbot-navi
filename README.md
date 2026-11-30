@@ -352,7 +352,7 @@ See [LICENSE](LICENSE) for the code license and [NOTICE](NOTICE) for third-party
           Jie Ding and Bo Chen and Ge Mu and Zhenhang Guo and Yuzheng Liu and Jiawei Wang and
           Zixuan Wang and Zihan Wang and Shizhe Zang and Xing Zhu and Yujun Shen and
           Yangyan Li and Xinghe Li},
-  url={https://github.com/Robbyant/lingbot-navi/blob/main/tech_report/Scene-aware%20Navigation%20with%20Spatial%20Memory.pdf},
+  journal={arXiv preprint arXiv:2611.35914},
   year={2026}
 }
 ```
